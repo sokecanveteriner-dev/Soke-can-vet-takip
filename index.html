@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Söke Can Vet Takip</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f7f7;
+  margin: 0;
+}
+header {
+  background: #008b8b;
+  color: white;
+  padding: 24px;
+  text-align: center;
+}
+main {
+  padding: 16px;
+  max-width: 600px;
+  margin: auto;
+}
+.kafes {
+  background: white;
+  padding: 18px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  border-left: 5px solid #008b8b;
+}
+h3 {
+  margin: 0 0 10px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Söke Can Vet Takip</h1>
+<p>Söke Can Veteriner Kliniği</p>
+</header>
+<main>
+<h2>Hasta ve Tedavi Takibi</h2>
+<p>Deneme ekranı – bağlantı henüz kurulmadı.</p>
+<div id="kafesler"></div>
+</main>
+<script>
+const alan = document.getElementById("kafesler");
+for (let i = 1; i <= 10; i++) {
+  const kart = document.createElement("div");
+  kart.className = "kafes";
+  kart.innerHTML = `
+    <h3>Kafes ${i}</h3>
+    <p>Hasta: Henüz eklenmedi</p>
+    <p>Tedavi: Bekliyor</p>
+  `;
+  alan.appendChild(kart);
+}
+</script>
+</body>
+</html>
